@@ -1,0 +1,3 @@
+﻿  ssdproject.cpp
+C:\Users\pavel\Downloads\ssdproject\ssdproject\ssdproject.cpp(47,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  ssdproject.vcxproj -> C:\Users\pavel\Downloads\ssdproject\x64\Debug\ssdproject.exe
